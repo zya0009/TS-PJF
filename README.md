@@ -17,4 +17,4 @@ Upon acceptance, this repository will provide:
 ## Updates
 Please feel free to **Star** or **Watch** this repository to receive notifications when the full code is officially released. 
 
-If you have any questions regarding the current status of the code, please refer to the corresponding author of the manuscript.
+If you have any questions regarding the current status of the code, please refer to the author of the manuscript.
