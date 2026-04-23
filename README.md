@@ -13,7 +13,6 @@ Upon acceptance, this repository will provide:
 - The complete source code of the TS-PJF framework.
 - Implementation scripts for training and evaluation.
 - Detailed step-by-step instructions to reproduce the results reported in the paper.
-- A toy dataset or instructions on how to access the data used in our experiments.
 
 ## Updates
 Please feel free to **Star** or **Watch** this repository to receive notifications when the full code is officially released. 
